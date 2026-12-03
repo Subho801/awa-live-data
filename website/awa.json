@@ -1,5 +1,5 @@
 {
-  "count": 20,
+  "count": 21,
   "items": [
     {
       "id": 2176477,
@@ -219,6 +219,17 @@
       "publishedAt": "2026-11-11 18:43:00",
       "arp_required": null,
       "keys_left": null,
+      "source": "featured"
+    },
+    {
+      "id": 2176871,
+      "title": "DUNK Closed",
+      "raw_title": "DUNK Closed Playtest Key Giveaway",
+      "url": "https://in.alienwarearena.com/ucf/show/2176871/boards/contest-and-giveaways-global/Giveaway/dunk-closed-playtest-key-giveaway",
+      "image": "https://media.alienwarearena.com/media/fec603a4fade13c4a932201ad4fb1c48.jpg?fit=crop&width=720&height=405&quality=75",
+      "publishedAt": "2026-12-01 12:03:00",
+      "arp_required": null,
+      "keys_left": 2496,
       "source": "featured"
     }
   ]
