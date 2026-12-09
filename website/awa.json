@@ -1,5 +1,5 @@
 {
-  "count": 21,
+  "count": 22,
   "items": [
     {
       "id": 2176477,
@@ -229,7 +229,18 @@
       "image": "https://media.alienwarearena.com/media/fec603a4fade13c4a932201ad4fb1c48.jpg?fit=crop&width=720&height=405&quality=75",
       "publishedAt": "2026-12-01 12:03:00",
       "arp_required": null,
-      "keys_left": 1055,
+      "keys_left": 1052,
+      "source": "featured"
+    },
+    {
+      "id": 2176886,
+      "title": "World of Tanks Holiday Ops",
+      "raw_title": "World of Tanks Holiday Ops Bonus Code Key Giveaway",
+      "url": "https://in.alienwarearena.com/ucf/show/2176886/boards/contest-and-giveaways-global/Giveaway/world-of-tanks-holiday-ops-bonus-code-key-giveaway",
+      "image": "https://media.alienwarearena.com/media/5437b9c7a62da1bad5fb9fb5c512ed79.jpg?fit=crop&width=720&height=405&quality=75",
+      "publishedAt": "2026-12-03 12:28:00",
+      "arp_required": null,
+      "keys_left": 5000,
       "source": "featured"
     }
   ]
