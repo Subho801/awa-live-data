@@ -1,5 +1,5 @@
 {
-  "count": 23,
+  "count": 24,
   "items": [
     {
       "id": 2176477,
@@ -251,7 +251,18 @@
       "image": "https://media.alienwarearena.com/media/b039977cc8605cac89df81d1a0b4dc8f.png?fit=crop&width=720&height=405&quality=75",
       "publishedAt": "2026-12-09 14:25:00",
       "arp_required": null,
-      "keys_left": 3209,
+      "keys_left": 3206,
+      "source": "featured"
+    },
+    {
+      "id": 2176920,
+      "title": "Chainers Farm Super Start",
+      "raw_title": "Chainers Farm Super Start Bundle Key Giveaway",
+      "url": "https://in.alienwarearena.com/ucf/show/2176920/boards/contest-and-giveaways-global/Giveaway/chainers-farm-super-start-bundle-key-giveaway",
+      "image": "https://media.alienwarearena.com/media/55b391df8096feba375d5720a23a89e1.jpg?fit=crop&width=720&height=405&quality=75",
+      "publishedAt": "2026-12-10 12:28:00",
+      "arp_required": null,
+      "keys_left": 4992,
       "source": "featured"
     }
   ]
