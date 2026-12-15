@@ -1,5 +1,5 @@
 {
-  "count": 24,
+  "count": 27,
   "items": [
     {
       "id": 2176477,
@@ -240,7 +240,7 @@
       "image": "https://media.alienwarearena.com/media/5437b9c7a62da1bad5fb9fb5c512ed79.jpg?fit=crop&width=720&height=405&quality=75",
       "publishedAt": "2026-12-03 12:28:00",
       "arp_required": null,
-      "keys_left": 3446,
+      "keys_left": 3445,
       "source": "featured"
     },
     {
@@ -251,7 +251,7 @@
       "image": "https://media.alienwarearena.com/media/b039977cc8605cac89df81d1a0b4dc8f.png?fit=crop&width=720&height=405&quality=75",
       "publishedAt": "2026-12-09 14:25:00",
       "arp_required": null,
-      "keys_left": 2941,
+      "keys_left": 2938,
       "source": "featured"
     },
     {
@@ -262,7 +262,40 @@
       "image": "https://media.alienwarearena.com/media/55b391df8096feba375d5720a23a89e1.jpg?fit=crop&width=720&height=405&quality=75",
       "publishedAt": "2026-12-10 12:28:00",
       "arp_required": null,
-      "keys_left": 3005,
+      "keys_left": 3000,
+      "source": "featured"
+    },
+    {
+      "id": 2176905,
+      "title": "Stream Train",
+      "raw_title": "Stream Train Steam Game Key Giveaway",
+      "url": "https://in.alienwarearena.com/ucf/show/2176905/boards/contest-and-giveaways-global/Giveaway/stream-train-steam-game-key-giveaway",
+      "image": "https://media.alienwarearena.com/media/f0e44c49318db54f290e93a0cb1e3970.jpg?fit=crop&width=720&height=405&quality=75",
+      "publishedAt": "2026-12-07 16:13:00",
+      "arp_required": 1000,
+      "keys_left": 2497,
+      "source": "featured"
+    },
+    {
+      "id": 2176903,
+      "title": "Signs of Life",
+      "raw_title": "Signs of Life Steam Game Key Giveaway",
+      "url": "https://in.alienwarearena.com/ucf/show/2176903/boards/contest-and-giveaways-global/Giveaway/signs-of-life-steam-game-key-giveaway",
+      "image": "https://media.alienwarearena.com/media/ca7c69a2acc540aae4a48a6cce807c42.jpg?fit=crop&width=720&height=405&quality=75",
+      "publishedAt": "2026-12-07 16:05:00",
+      "arp_required": 1000,
+      "keys_left": 2497,
+      "source": "featured"
+    },
+    {
+      "id": 2176902,
+      "title": "Machinarium",
+      "raw_title": "Machinarium Steam Game Key Giveaway",
+      "url": "https://in.alienwarearena.com/ucf/show/2176902/boards/contest-and-giveaways-global/Giveaway/machinarium-steam-game-key-giveaway",
+      "image": "https://media.alienwarearena.com/media/a2c224bb8ef6f880a5c01dc557e43549.png?fit=crop&width=720&height=405&quality=75",
+      "publishedAt": "2026-12-07 16:03:00",
+      "arp_required": 2000,
+      "keys_left": 2497,
       "source": "featured"
     }
   ]
