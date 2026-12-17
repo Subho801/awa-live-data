@@ -1,5 +1,5 @@
 {
-  "count": 27,
+  "count": 28,
   "items": [
     {
       "id": 2176477,
@@ -251,7 +251,7 @@
       "image": "https://media.alienwarearena.com/media/b039977cc8605cac89df81d1a0b4dc8f.png?fit=crop&width=720&height=405&quality=75",
       "publishedAt": "2026-12-09 14:25:00",
       "arp_required": null,
-      "keys_left": 2630,
+      "keys_left": 2629,
       "source": "featured"
     },
     {
@@ -296,6 +296,17 @@
       "publishedAt": "2026-12-07 16:03:00",
       "arp_required": 2000,
       "keys_left": 1367,
+      "source": "featured"
+    },
+    {
+      "id": 2176958,
+      "title": "Nightholme",
+      "raw_title": "Nightholme Playtest Key Giveaway",
+      "url": "https://in.alienwarearena.com/ucf/show/2176958/boards/contest-and-giveaways-global/Giveaway/nightholme-playtest-key-giveaway",
+      "image": "https://media.alienwarearena.com/media/9404445066638615e0a2eaabece22f7d.jpg?fit=crop&width=720&height=405&quality=75",
+      "publishedAt": "2026-12-16 17:27:00",
+      "arp_required": null,
+      "keys_left": 2500,
       "source": "featured"
     }
   ]
