@@ -273,7 +273,7 @@
       "image": "https://media.alienwarearena.com/media/f0e44c49318db54f290e93a0cb1e3970.jpg?fit=crop&width=720&height=405&quality=75",
       "publishedAt": "2026-12-07 16:13:00",
       "arp_required": 1000,
-      "keys_left": 941,
+      "keys_left": 940,
       "source": "featured"
     },
     {
@@ -295,7 +295,7 @@
       "image": "https://media.alienwarearena.com/media/a2c224bb8ef6f880a5c01dc557e43549.png?fit=crop&width=720&height=405&quality=75",
       "publishedAt": "2026-12-07 16:03:00",
       "arp_required": 2000,
-      "keys_left": 1305,
+      "keys_left": 1304,
       "source": "featured"
     },
     {
@@ -306,7 +306,7 @@
       "image": "https://media.alienwarearena.com/media/9404445066638615e0a2eaabece22f7d.jpg?fit=crop&width=720&height=405&quality=75",
       "publishedAt": "2026-12-16 17:27:00",
       "arp_required": null,
-      "keys_left": 791,
+      "keys_left": 779,
       "source": "featured"
     }
   ]
