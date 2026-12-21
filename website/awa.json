@@ -1,5 +1,5 @@
 {
-  "count": 29,
+  "count": 30,
   "items": [
     {
       "id": 2176477,
@@ -240,7 +240,7 @@
       "image": "https://media.alienwarearena.com/media/5437b9c7a62da1bad5fb9fb5c512ed79.jpg?fit=crop&width=720&height=405&quality=75",
       "publishedAt": "2026-12-03 12:28:00",
       "arp_required": null,
-      "keys_left": 2487,
+      "keys_left": 2484,
       "source": "featured"
     },
     {
@@ -306,7 +306,7 @@
       "image": "https://media.alienwarearena.com/media/9404445066638615e0a2eaabece22f7d.jpg?fit=crop&width=720&height=405&quality=75",
       "publishedAt": "2026-12-16 17:27:00",
       "arp_required": null,
-      "keys_left": 11,
+      "keys_left": 53,
       "source": "featured"
     },
     {
@@ -316,6 +316,17 @@
       "url": "https://in.alienwarearena.com/ucf/show/2176915/boards/contest-and-giveaways-global/Giveaway/teach-my-little-sister-how-to-drive-exclusive-multiplayer-playtest-key-giveaway",
       "image": "https://media.alienwarearena.com/media/74a0da0769b7a249197cb349d9e0fdc4.jpg?fit=crop&width=720&height=405&quality=75",
       "publishedAt": "2026-12-09 12:59:00",
+      "arp_required": null,
+      "keys_left": 2496,
+      "source": "featured"
+    },
+    {
+      "id": 2176972,
+      "title": "LET MY FAMILY IN",
+      "raw_title": "LET MY FAMILY IN Playtest Key Giveaway",
+      "url": "https://in.alienwarearena.com/ucf/show/2176972/boards/contest-and-giveaways-global/Giveaway/let-my-family-in-playtest-key-giveaway",
+      "image": "https://media.alienwarearena.com/media/6fa8775b956543025b64690942398e83.jpg?fit=crop&width=720&height=405&quality=75",
+      "publishedAt": "2026-12-17 18:52:00",
       "arp_required": null,
       "keys_left": 2496,
       "source": "featured"
